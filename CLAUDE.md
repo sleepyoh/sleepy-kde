@@ -35,7 +35,7 @@ Published as `ghcr.io/sleepyoh/sleepy-kde:latest`.
 (192.168.1.40): `build-plasma.timer` runs `build-plasma.service` at 13:30, which pulls `main`,
 runs `just build` and `just rechunk` (chunkah, rootless), and pushes to
 `192.168.1.10:5000/plasma` as `:latest` and `:YYYYMMDD` with `--tls-verify=false`.
-divine-silver has the same setup as `build-gnome.*` at 14:30, so the unit names must stay
+sleepy-gnome has the same setup as `build-gnome.*` at 14:30, so the unit names must stay
 different.
 
 ## Adding an app
