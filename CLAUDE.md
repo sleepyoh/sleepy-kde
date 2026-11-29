@@ -69,7 +69,8 @@ Fetch the latest release rather than pinning a version, so the daily build keeps
 ## Build and release
 
 - Work happens directly on `main`; if a build breaks, revert the commit.
-- GitHub Actions builds on PRs, but only publishes from `main` (on push, daily at 10:05 UTC,
-  or manually). The daily build is how packages and apps get updated.
+- GitHub Actions builds and publishes `main` only daily at 10:05 UTC or when started manually
+  (`gh workflow run build.yml`), not on push or PRs. Test locally with `just build` if needed.
+  The daily build is how packages and apps get updated.
 - Local build: `just build`. Check Justfile syntax: `just check`.
 - The Justfile's VM and disk image recipes are template leftovers: `disk_config/` was removed.
