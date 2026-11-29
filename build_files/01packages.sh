@@ -50,8 +50,7 @@ dnf5 install -y \
     plasma-oxygen \
     oxygen-icon-theme \
     oxygen-cursor-themes \
-    oxygen-sounds \
-    blender
+    oxygen-sounds
 
 # Remove default packages I don't use
 dnf5 remove -y \
