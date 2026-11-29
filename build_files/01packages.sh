@@ -27,7 +27,6 @@ dnf5 install -y \
     lolcat \
     cowsay \
     cmatrix \
-    syncthing \
     gh
 
 # Install applications
