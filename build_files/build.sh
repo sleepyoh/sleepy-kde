@@ -24,10 +24,13 @@ bash "$SCRIPT_DIR/04missioncenter.sh"
 echo "Installing Mindustry..."
 bash "$SCRIPT_DIR/05mindustry.sh"
 
+echo "Installing FurMark..."
+bash "$SCRIPT_DIR/06furmark.sh"
+
 echo "Enabling services..."
-bash "$SCRIPT_DIR/06systemctl.sh"
+bash "$SCRIPT_DIR/07systemctl.sh"
 
 echo "Cleaning up..."
-bash "$SCRIPT_DIR/07cleanup.sh"
+bash "$SCRIPT_DIR/08cleanup.sh"
 
 echo "Build process completed."

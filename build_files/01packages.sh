@@ -74,7 +74,7 @@ dnf5 remove -y \
     kf6-baloo-file
 
 # Remove printing and scanning (no printer/scanner on this PC)
-# If you delete this block, uncomment "systemctl disable cups.service" in 06systemctl.sh
+# If you delete this block, uncomment "systemctl disable cups.service" in 07systemctl.sh
 dnf5 remove -y \
     cups \
     cups-filters \
@@ -107,7 +107,7 @@ dnf5 remove -y \
 
 # Remove VM guest tools (this runs on bare metal, not inside a VM)
 # qemu-guest-agent stays on purpose.
-# If you delete this block, uncomment the VM guest lines in 06systemctl.sh
+# If you delete this block, uncomment the VM guest lines in 07systemctl.sh
 dnf5 remove -y \
     open-vm-tools \
     open-vm-tools-desktop \
