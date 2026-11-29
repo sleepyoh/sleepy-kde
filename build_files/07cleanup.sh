@@ -24,6 +24,10 @@ rm -rf /var/lib/dnf/repos
 rm -f /usr/share/applications/org.kde.plasma.emojier.desktop \
       /usr/share/kglobalaccel/org.kde.plasma.emojier.desktop
 
+# Remove menu entries for terminal programs; they're still run from the terminal.
+rm -f /usr/share/applications/btop.desktop \
+      /usr/share/applications/htop.desktop
+
 # Not needed: /tmp is a tmpfs mount in the Containerfile, so it never ends up in the image.
 # Uncomment if that mount is ever removed.
 #rm -rf /tmp/*
